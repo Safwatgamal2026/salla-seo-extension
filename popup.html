@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body {
+      font-family: Arial;
+      padding: 12px;
+      width: 360px;
+      background: #111;
+      color: #fff;
+    }
+    h3 {
+      font-size: 14px;
+      margin: 10px 0 4px;
+      color: #4fd1c5;
+    }
+    textarea {
+      width: 100%;
+      min-height: 70px;
+      padding: 6px;
+      font-size: 12px;
+      border-radius: 4px;
+      margin-bottom: 6px;
+    }
+    button {
+      width: 100%;
+      padding: 8px;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+      background: #4fd1c5;
+      color: #000;
+      margin-bottom: 8px;
+    }
+    .copy {
+      background: #2d3748;
+      color: #fff;
+    }
+    #status {
+      font-size: 13px;
+      margin-bottom: 8px;
+    }
+    input {
+      width: 100%;
+      padding: 6px;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="status">اكتب اسم المنتج</div>
+
+  <input id="productName" placeholder="اسم المنتج" />
+
+  <button id="generate">توليد محتوى SEO</button>
+
+  <h3>Page Title</h3>
+  <textarea id="seoTitle"></textarea>
+  <button class="copy" data-id="seoTitle">نسخ</button>
+
+  <h3>SEO URL</h3>
+  <textarea id="seoUrl"></textarea>
+  <button class="copy" data-id="seoUrl">نسخ</button>
+
+  <h3>Page Description</h3>
+  <textarea id="seoDescription"></textarea>
+  <button class="copy" data-id="seoDescription">نسخ</button>
+
+  <h3>وصف المنتج</h3>
+  <textarea id="productDescription"></textarea>
+  <button class="copy" data-id="productDescription">نسخ</button>
+
+  <button id="copyAll">نسخ كل المحتوى</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Salla SEO Generator - Wafeer",
+  "version": "5.0",
+  "description": "SEO Content Generator for Salla (Preview & Copy Mode)",
+  "permissions": ["activeTab", "storage"],
+  "host_permissions": ["https://openrouter.ai/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
